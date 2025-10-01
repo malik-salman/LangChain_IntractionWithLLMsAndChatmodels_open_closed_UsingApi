@@ -1,0 +1,18 @@
+# Create the .gitignore file using echo and append (>>)
+echo # Virtual Environment > .gitignore
+echo LangChainVEnv/ >> .gitignore
+echo venv/ >> .gitignore
+echo env/ >> .gitignore
+echo ENV/ >> .gitignore
+echo .venv/ >> .gitignore
+echo. >> .gitignore
+echo # Environment variables >> .gitignore
+echo .env >> .gitignore
+echo .env.local >> .gitignore
+echo. >> .gitignore
+echo # Python >> .gitignore
+echo __pycache__/ >> .gitignore
+echo *.py[cod] >> .gitignore
+echo *.egg-info/ >> .gitignore
+echo dist/ >> .gitignore
+echo build/ >> .gitignore
